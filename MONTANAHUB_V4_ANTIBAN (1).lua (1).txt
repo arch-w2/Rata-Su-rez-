@@ -572,8 +572,8 @@ return
  local Window = WindUI:CreateWindow({
   Icon = "rbxassetid://74826351036046",
   IconThemed = true,
-  Title = "m_0xzil8vp Hub | Block Spin Paid🔫",
-  Author = "by m_p6wxjn6h.lua",
+  Title = "pendejos",
+  Author = "by derian",
   Folder = "bsp_cfg_v4",
   -- Tamaño estilo Morty Hub (tabs legibles)
   Size = UDim2.fromOffset(520, 460),
